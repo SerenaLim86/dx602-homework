@@ -1,0 +1,57 @@
+State,State Abbreviation,Region Number (REGIONC),Region Name,Division Number (DIVISION),Division Name
+Connecticut,CT,1,Northeast,1,New England
+Maine,ME,1,Northeast,1,New England
+Massachusetts,MA,1,Northeast,1,New England
+New Hampshire,NH,1,Northeast,1,New England
+Rhode Island,RI,1,Northeast,1,New England
+Vermont,VT,1,Northeast,1,New England
+New Jersey,NJ,1,Northeast,2,Middle Atlantic
+New York,NY,1,Northeast,2,Middle Atlantic
+Pennsylvania,PA,1,Northeast,2,Middle Atlantic
+Illinois,IL,2,Midwest,3,East North Central
+Indiana,IN,2,Midwest,3,East North Central
+Michigan,MI,2,Midwest,3,East North Central
+Ohio,OH,2,Midwest,3,East North Central
+Wisconsin,WI,2,Midwest,3,East North Central
+Iowa,IA,2,Midwest,4,West North Central
+Kansas,KS,2,Midwest,4,West North Central
+Minnesota,MN,2,Midwest,4,West North Central
+Missouri,MO,2,Midwest,4,West North Central
+Nebraska,NE,2,Midwest,4,West North Central
+North Dakota,ND,2,Midwest,4,West North Central
+South Dakota,SD,2,Midwest,4,West North Central
+Delaware,DE,3,South,5,South Atlantic
+District of Columbia,DC,3,South,5,South Atlantic
+Florida,FL,3,South,5,South Atlantic
+Georgia,GA,3,South,5,South Atlantic
+Maryland,MD,3,South,5,South Atlantic
+North Carolina,NC,3,South,5,South Atlantic
+South Carolina,SC,3,South,5,South Atlantic
+Virginia,VA,3,South,5,South Atlantic
+West Virginia,WV,3,South,5,South Atlantic
+Alabama,AL,3,South,6,East South Central
+Kentucky,KY,3,South,6,East South Central
+Mississippi,MS,3,South,6,East South Central
+Tennessee,TN,3,South,6,East South Central
+Arkansas,AR,3,South,7,West South Central
+Louisiana,LA,3,South,7,West South Central
+Oklahoma,OK,3,South,7,West South Central
+Texas,TX,3,South,7,West South Central
+Colorado,CO,4,West,8,Mountain North
+Idaho,ID,4,West,8,Mountain North
+Montana,MT,4,West,8,Mountain North
+Utah,UT,4,West,8,Mountain North
+Wyoming,WY,4,West,8,Mountain North
+Arizona,AZ,4,West,9,Mountain South
+Nevada,NV,4,West,9,Mountain South
+New Mexico,NM,4,West,9,Mountain South
+Alaska,AK,4,West,10,Pacific
+California,CA,4,West,10,Pacific
+Hawaii,HI,4,West,10,Pacific
+Oregon,OR,4,West,10,Pacific
+Washington,WA,4,West,10,Pacific
+,,,,,
+Notes:,,,,,
+50 states + District of Columbia (51 rows). Codes match REGIONC and DIVISION in home_data_final.csv.,,,,,
+"Source (regions, divisions, state membership): U.S. Census Bureau, ""Census Regions and Divisions of the United States"", https://www2.census.gov/geo/pdfs/maps-data/maps/reference/us_regdiv.pdf",,,,,
+"The Census map shows 4 regions and 9 divisions without code numbers. The numbers follow the coding in home_data_final.csv (EIA RECS), which splits the Census Mountain division into Mountain North (8: CO, ID, MT, UT, WY) and Mountain South (9: AZ, NV, NM); Pacific is 10.",,,,,

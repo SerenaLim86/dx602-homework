@@ -1,0 +1,36 @@
+Feature Name,Description
+DOEID,Household ID
+REGIONC,Census region
+DIVISION,Census division
+CLIMATE_REGION_PUB,Climate zone
+TOTROOMS,Total rooms in a house
+TOTSQFT_EN,Total square footage (ft)
+TOTHSQFT,Heated area
+TOTCSQFT,Cooled area
+KWH,Electricity consumption (1 kilowatt of power/ hour)
+BTUEL,Total energy use in BTU (British Thermal Unit); how much heat a system can add or remove from your space in an hour
+DOLLAREL,Electricity cost
+TEMPHOME,Temperature when home
+TEMPGONE,Temperature when away
+TEMPNITE,Night temperature
+NHSLDMEM,Number of Household Members
+ATHOME,Time spent at home
+MONEYPY,"Household monthly income categories  : 
+Less than $2,500................................. 01 
+$2,500 to $4,999 ................................ 02 
+$5,000 to $7,499................................. 03 
+$7,500 to $9,999................................. 04 
+$10,000 to $14,999............................. 05 
+$15,000 to $19,999............................. 06 
+$20,000 to $24,999............................. 07 
+$25,000 to $29,999............................. 08 
+$30,000 to $34,999............................. 09 
+$35,000 to $39,999............................. 10"
+ENERGYASST,Participation in energy assistance programs
+BTUEL_TOTALS,Sum of major BTU consumption components
+EL_TOTALS,Total Number of major electricity usage components
+COOL_PCT,New (derived) column: share of floor area cooled = TOTCSQFT / TOTSQFT_EN
+HEAT_PCT,New (derived) column: share of floor area heated = TOTHSQFT / TOTSQFT_EN
+PRICE_PER_KWH,New (derived) column: price paid per kWh = DOLLAREL / KWH
+REGION_NAME,"New (derived) column: census region name for each REGIONC code, from the USA Census Regions & Div_ref tab"
+DIVISION_NAME,"New (derived) column: census division name for each DIVISION code, from the USA Census Regions & Div_ref tab"
